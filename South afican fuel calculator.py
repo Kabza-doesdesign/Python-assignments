@@ -1,0 +1,7 @@
+Kilometers = int(input("Enter kilometers to drive: "))
+Petrol_price_per_litre = float(input("petrol price/liter:"))
+litres_needed = (Kilometers/10)
+print(litres_needed)
+total_cost = (litres_needed * Petrol_price_per_litre) 
+print(total_cost)
+print(round(total_cost, 2))
